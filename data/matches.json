@@ -45260,11 +45260,12 @@
         "date": "2026-11-28",
         "time": "16:30"
       },
-      "status": "scheduled",
+      "status": "finished",
+      "score": "1:4",
       "uid": "5126ecc69a227acced9eecb6b56cdb65@cska-calendar",
       "created": "2026-10-12T13:36:42.227Z",
-      "modified": "2026-10-12T13:36:42.227Z",
-      "sequence": 0
+      "modified": "2026-11-29T11:26:52.590Z",
+      "sequence": 1
     },
     {
       "refs": [
@@ -45891,26 +45892,26 @@
       "seasonId": 223974,
       "season": "2025",
       "count": 4,
-      "fetchedAt": "2026-11-28T11:18:49.494Z"
+      "fetchedAt": "2026-11-29T11:26:52.590Z"
     },
     {
       "seasonId": 223979,
       "season": "2025/26",
       "count": 42,
-      "fetchedAt": "2026-11-28T11:18:49.494Z"
+      "fetchedAt": "2026-11-29T11:26:52.590Z"
     },
     {
       "seasonId": 223980,
       "season": "2026",
       "count": 9,
-      "fetchedAt": "2026-11-28T11:18:49.494Z"
+      "fetchedAt": "2026-11-29T11:26:52.590Z"
     },
     {
       "seasonId": 223981,
       "season": "2026/27",
-      "count": 29,
-      "fetchedAt": "2026-11-28T11:18:49.494Z"
+      "count": 30,
+      "fetchedAt": "2026-11-29T11:26:52.590Z"
     }
   ],
-  "updatedAt": "2026-11-28T11:18:49.494Z"
+  "updatedAt": "2026-11-29T11:26:52.590Z"
 }

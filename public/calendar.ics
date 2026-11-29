@@ -33762,22 +33762,23 @@ LAST-MODIFIED:20261125T120247Z
 END:VEVENT
 BEGIN:VEVENT
 UID:5126ecc69a227acced9eecb6b56cdb65@cska-calendar
-SEQUENCE:0
-DTSTAMP:20261012T133642Z
+SEQUENCE:1
+DTSTAMP:20261129T112652Z
 DTSTART:20261128T133000Z
 DTEND:20261128T153000Z
-SUMMARY:⚽ ЦСКА — Зенит
+SUMMARY:⚽ ЦСКА 1:4 Зенит
 TRANSP:TRANSPARENT
 LOCATION:ВЭБ Арена
 DESCRIPTION:Альфа-Банк РПЛ\nСезон: 2026/27\nТур 16\nХ
  озяева: ЦСКА\nГости: Зенит\nСтадион: ВЭБ А
- рена\n28 ноябрь 2026\, 16:30 (Москва)\nПродолжит
- ельность события условная: 2 часа.\nhttps://pfc
- -cska.com/ru/matchi/kalendar-matchej/32233/
+ рена\n28 ноябрь 2026\, 16:30 (Москва)\nИтоговый с
+ чёт: 1:4\nПродолжительность события услов
+ ная: 2 часа.\nhttps://pfc-cska.com/ru/matchi/kalendar-matchej/32233
+ /
 URL;VALUE=URI:https://pfc-cska.com/ru/matchi/kalendar-matchej/32233/
 STATUS:CONFIRMED
 CREATED:20261012T133642Z
-LAST-MODIFIED:20261012T133642Z
+LAST-MODIFIED:20261129T112652Z
 END:VEVENT
 BEGIN:VEVENT
 UID:1eb1d36974e6a48e1d7aa18502252b79@cska-calendar
