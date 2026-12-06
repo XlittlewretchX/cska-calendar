@@ -33782,22 +33782,23 @@ LAST-MODIFIED:20261129T112652Z
 END:VEVENT
 BEGIN:VEVENT
 UID:1eb1d36974e6a48e1d7aa18502252b79@cska-calendar
-SEQUENCE:0
-DTSTAMP:20261012T133642Z
+SEQUENCE:1
+DTSTAMP:20261206T112014Z
 DTSTART:20261205T121500Z
 DTEND:20261205T141500Z
-SUMMARY:⚽ Родина — ЦСКА
+SUMMARY:⚽ Родина 7:3 ЦСКА
 TRANSP:TRANSPARENT
 LOCATION:Арена Химки
 DESCRIPTION:Альфа-Банк РПЛ\nСезон: 2026/27\nТур 17\nХ
  озяева: Родина\nГости: ЦСКА\nСтадион: Арен
- а Химки\n5 декабрь 2026\, 15:15 (Москва)\nПродол
- жительность события условная: 2 часа.\nhttps
- ://pfc-cska.com/ru/matchi/kalendar-matchej/32279/
+ а Химки\n5 декабрь 2026\, 15:15 (Москва)\nИтогов
+ ый счёт: 7:3\nПродолжительность события ус
+ ловная: 2 часа.\nhttps://pfc-cska.com/ru/matchi/kalendar-matchej
+ /32279/
 URL;VALUE=URI:https://pfc-cska.com/ru/matchi/kalendar-matchej/32279/
 STATUS:CONFIRMED
 CREATED:20261012T133642Z
-LAST-MODIFIED:20261012T133642Z
+LAST-MODIFIED:20261206T112014Z
 END:VEVENT
 BEGIN:VEVENT
 UID:12a5c089cbeb43b289d9fdf6a096beb1@cska-calendar
