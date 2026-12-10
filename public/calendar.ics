@@ -33802,25 +33802,22 @@ LAST-MODIFIED:20261206T112014Z
 END:VEVENT
 BEGIN:VEVENT
 UID:12a5c089cbeb43b289d9fdf6a096beb1@cska-calendar
-SEQUENCE:0
-DTSTAMP:20261012T133642Z
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270302
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SEQUENCE:1
+DTSTAMP:20261210T174027Z
+DTSTART:20270227T121500Z
+DTEND:20270227T141500Z
 SUMMARY:⚽ Ростов — ЦСКА
 TRANSP:TRANSPARENT
 LOCATION:Ростов Арена
 DESCRIPTION:Альфа-Банк РПЛ\nСезон: 2026/27\nТур 18\nХ
  озяева: Ростов\nГости: ЦСКА\nСтадион: Рост
- ов Арена\nПредварительное расписание: 2027
- -02-26 — 2027-03-01 включительно. Точная дата и 
- время будут уточнены.\nhttps://pfc-cska.com/ru/matchi/ka
- lendar-matchej/32232/
+ ов Арена\n27 февраль 2027\, 15:15 (Москва)\nПродо
+ лжительность события условная: 2 часа.\nhtt
+ ps://pfc-cska.com/ru/matchi/kalendar-matchej/32232/
 URL;VALUE=URI:https://pfc-cska.com/ru/matchi/kalendar-matchej/32232/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 CREATED:20261012T133642Z
-LAST-MODIFIED:20261012T133642Z
+LAST-MODIFIED:20261210T174027Z
 END:VEVENT
 BEGIN:VEVENT
 UID:1387607f11abe735d54e2ef780a149f7@cska-calendar
@@ -33846,69 +33843,61 @@ LAST-MODIFIED:20261127T114256Z
 END:VEVENT
 BEGIN:VEVENT
 UID:50841e66a1d0e156ab61cd85b02d6e2f@cska-calendar
-SEQUENCE:0
-DTSTAMP:20261130T125325Z
-DTSTART;VALUE=DATE:20270302
-DTEND;VALUE=DATE:20270305
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SEQUENCE:1
+DTSTAMP:20261210T174027Z
+DTSTART:20270303T170000Z
+DTEND:20270303T190000Z
 SUMMARY:⚽ ЦСКА — Спартак М
 TRANSP:TRANSPARENT
 LOCATION:ВЭБ Арена
 DESCRIPTION:FONBET Кубок России\nСезон: 2026/27\nПуть 
  РПЛ\, 1/8 финала\nХозяева: ЦСКА\nГости: Спар
- так М\nСтадион: ВЭБ Арена\nПредварительно
- е расписание: 2027-03-02 — 2027-03-04 включительн
- о. Точная дата и время будут уточнены.\nhttp
- s://pfc-cska.com/ru/matchi/kalendar-matchej/32815/
+ так М\nСтадион: ВЭБ Арена\n3 март 2027\, 20:00 (М
+ осква)\nПродолжительность события услов
+ ная: 2 часа.\nhttps://pfc-cska.com/ru/matchi/kalendar-matchej/32815
+ /
 URL;VALUE=URI:https://pfc-cska.com/ru/matchi/kalendar-matchej/32815/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 CREATED:20261130T125325Z
-LAST-MODIFIED:20261130T125325Z
+LAST-MODIFIED:20261210T174027Z
 END:VEVENT
 BEGIN:VEVENT
 UID:a144e0046749cbc2cdee907025c407d8@cska-calendar
-SEQUENCE:0
-DTSTAMP:20261012T133642Z
-DTSTART;VALUE=DATE:20270305
-DTEND;VALUE=DATE:20270309
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SEQUENCE:1
+DTSTAMP:20261210T174027Z
+DTSTART:20270307T144500Z
+DTEND:20270307T164500Z
 SUMMARY:⚽ Локомотив — ЦСКА
 TRANSP:TRANSPARENT
 LOCATION:РЖД Арена
 DESCRIPTION:Альфа-Банк РПЛ\nСезон: 2026/27\nТур 19\nХ
  озяева: Локомотив\nГости: ЦСКА\nСтадион: Р
- ЖД Арена\nПредварительное расписание: 2027
- -03-05 — 2027-03-08 включительно. Точная дата и 
- время будут уточнены.\nhttps://pfc-cska.com/ru/matchi/ka
- lendar-matchej/32231/
+ ЖД Арена\n7 март 2027\, 17:45 (Москва)\nПродолжи
+ тельность события условная: 2 часа.\nhttps://p
+ fc-cska.com/ru/matchi/kalendar-matchej/32231/
 URL;VALUE=URI:https://pfc-cska.com/ru/matchi/kalendar-matchej/32231/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 CREATED:20261012T133642Z
-LAST-MODIFIED:20261012T133642Z
+LAST-MODIFIED:20261210T174027Z
 END:VEVENT
 BEGIN:VEVENT
 UID:d590b4b0be77bda6760ab11b98144e6c@cska-calendar
-SEQUENCE:0
-DTSTAMP:20261012T133642Z
-DTSTART;VALUE=DATE:20270312
-DTEND;VALUE=DATE:20270316
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SEQUENCE:1
+DTSTAMP:20261210T174027Z
+DTSTART:20270313T121500Z
+DTEND:20270313T141500Z
 SUMMARY:⚽ Факел — ЦСКА
 TRANSP:TRANSPARENT
 LOCATION:Факел
 DESCRIPTION:Альфа-Банк РПЛ\nСезон: 2026/27\nТур 20\nХ
  озяева: Факел\nГости: ЦСКА\nСтадион: Факел
- \nПредварительное расписание: 2027-03-12 — 2027
- -03-15 включительно. Точная дата и время бу
- дут уточнены.\nhttps://pfc-cska.com/ru/matchi/kalendar-matchej/
- 32230/
+ \n13 март 2027\, 15:15 (Москва)\nПродолжительнос
+ ть события условная: 2 часа.\nhttps://pfc-cska.com/ru
+ /matchi/kalendar-matchej/32230/
 URL;VALUE=URI:https://pfc-cska.com/ru/matchi/kalendar-matchej/32230/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 CREATED:20261012T133642Z
-LAST-MODIFIED:20261012T133642Z
+LAST-MODIFIED:20261210T174027Z
 END:VEVENT
 BEGIN:VEVENT
 UID:4cfaa9dcc777126a37ba2ac7224dda3f@cska-calendar
@@ -33934,47 +33923,42 @@ LAST-MODIFIED:20261127T114256Z
 END:VEVENT
 BEGIN:VEVENT
 UID:49edece0355301a8f7e228ec1c2ef835@cska-calendar
-SEQUENCE:0
-DTSTAMP:20261130T125325Z
-DTSTART;VALUE=DATE:20270316
-DTEND;VALUE=DATE:20270319
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SEQUENCE:1
+DTSTAMP:20261210T174027Z
+DTSTART:20270317T174500Z
+DTEND:20270317T194500Z
 SUMMARY:⚽ Спартак М — ЦСКА
 TRANSP:TRANSPARENT
 LOCATION:Лукойл Арена
 DESCRIPTION:FONBET Кубок России\nСезон: 2026/27\nПуть 
  РПЛ\, 1/8 финала\nХозяева: Спартак М\nГости: 
- ЦСКА\nСтадион: Лукойл Арена\nПредварител
- ьное расписание: 2027-03-16 — 2027-03-18 включите
- льно. Точная дата и время будут уточнены.
- \nhttps://pfc-cska.com/ru/matchi/kalendar-matchej/32814/
+ ЦСКА\nСтадион: Лукойл Арена\n17 март 2027\, 20:4
+ 5 (Москва)\nПродолжительность события усл
+ овная: 2 часа.\nhttps://pfc-cska.com/ru/matchi/kalendar-matchej/3
+ 2814/
 URL;VALUE=URI:https://pfc-cska.com/ru/matchi/kalendar-matchej/32814/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 CREATED:20261130T125325Z
-LAST-MODIFIED:20261130T125325Z
+LAST-MODIFIED:20261210T174027Z
 END:VEVENT
 BEGIN:VEVENT
 UID:f80fe0515b80b92f91108c1297d5b9cf@cska-calendar
-SEQUENCE:0
-DTSTAMP:20261012T133642Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270322
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-MSNCALENDAR-ALLDAYEVENT:TRUE
+SEQUENCE:1
+DTSTAMP:20261210T174027Z
+DTSTART:20270321T133000Z
+DTEND:20270321T153000Z
 SUMMARY:⚽ ЦСКА — Оренбург
 TRANSP:TRANSPARENT
 LOCATION:ВЭБ Арена
 DESCRIPTION:Альфа-Банк РПЛ\nСезон: 2026/27\nТур 21\nХ
  озяева: ЦСКА\nГости: Оренбург\nСтадион: ВЭ
- Б Арена\nПредварительное расписание: 2027-0
- 3-19 — 2027-03-21 включительно. Точная дата и в
- ремя будут уточнены.\nhttps://pfc-cska.com/ru/matchi/kale
- ndar-matchej/32229/
+ Б Арена\n21 март 2027\, 16:30 (Москва)\nПродолжит
+ ельность события условная: 2 часа.\nhttps://pfc
+ -cska.com/ru/matchi/kalendar-matchej/32229/
 URL;VALUE=URI:https://pfc-cska.com/ru/matchi/kalendar-matchej/32229/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 CREATED:20261012T133642Z
-LAST-MODIFIED:20261012T133642Z
+LAST-MODIFIED:20261210T174027Z
 END:VEVENT
 BEGIN:VEVENT
 UID:139c8cae8960ecfe3ca4e40a8aabd915@cska-calendar

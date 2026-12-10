@@ -45310,15 +45310,15 @@
       "round": "Тур 18",
       "venue": "Ростов Арена",
       "schedule": {
-        "kind": "range",
-        "from": "2027-02-26",
-        "through": "2027-03-01"
+        "kind": "timed",
+        "date": "2027-02-27",
+        "time": "15:15"
       },
       "status": "scheduled",
       "uid": "12a5c089cbeb43b289d9fdf6a096beb1@cska-calendar",
       "created": "2026-10-12T13:36:42.227Z",
-      "modified": "2026-10-12T13:36:42.227Z",
-      "sequence": 0
+      "modified": "2026-12-10T17:40:27.814Z",
+      "sequence": 1
     },
     {
       "refs": [
@@ -45362,15 +45362,15 @@
       "round": "Путь РПЛ, 1/8 финала",
       "venue": "ВЭБ Арена",
       "schedule": {
-        "kind": "range",
-        "from": "2027-03-02",
-        "through": "2027-03-04"
+        "kind": "timed",
+        "date": "2027-03-03",
+        "time": "20:00"
       },
       "status": "scheduled",
       "uid": "50841e66a1d0e156ab61cd85b02d6e2f@cska-calendar",
       "created": "2026-11-30T12:53:25.180Z",
-      "modified": "2026-11-30T12:53:25.180Z",
-      "sequence": 0
+      "modified": "2026-12-10T17:40:27.814Z",
+      "sequence": 1
     },
     {
       "refs": [
@@ -45388,15 +45388,15 @@
       "round": "Тур 19",
       "venue": "РЖД Арена",
       "schedule": {
-        "kind": "range",
-        "from": "2027-03-05",
-        "through": "2027-03-08"
+        "kind": "timed",
+        "date": "2027-03-07",
+        "time": "17:45"
       },
       "status": "scheduled",
       "uid": "a144e0046749cbc2cdee907025c407d8@cska-calendar",
       "created": "2026-10-12T13:36:42.227Z",
-      "modified": "2026-10-12T13:36:42.227Z",
-      "sequence": 0
+      "modified": "2026-12-10T17:40:27.814Z",
+      "sequence": 1
     },
     {
       "refs": [
@@ -45414,15 +45414,15 @@
       "round": "Тур 20",
       "venue": "Факел",
       "schedule": {
-        "kind": "range",
-        "from": "2027-03-12",
-        "through": "2027-03-15"
+        "kind": "timed",
+        "date": "2027-03-13",
+        "time": "15:15"
       },
       "status": "scheduled",
       "uid": "d590b4b0be77bda6760ab11b98144e6c@cska-calendar",
       "created": "2026-10-12T13:36:42.227Z",
-      "modified": "2026-10-12T13:36:42.227Z",
-      "sequence": 0
+      "modified": "2026-12-10T17:40:27.814Z",
+      "sequence": 1
     },
     {
       "refs": [
@@ -45466,15 +45466,15 @@
       "round": "Путь РПЛ, 1/8 финала",
       "venue": "Лукойл Арена",
       "schedule": {
-        "kind": "range",
-        "from": "2027-03-16",
-        "through": "2027-03-18"
+        "kind": "timed",
+        "date": "2027-03-17",
+        "time": "20:45"
       },
       "status": "scheduled",
       "uid": "49edece0355301a8f7e228ec1c2ef835@cska-calendar",
       "created": "2026-11-30T12:53:25.180Z",
-      "modified": "2026-11-30T12:53:25.180Z",
-      "sequence": 0
+      "modified": "2026-12-10T17:40:27.814Z",
+      "sequence": 1
     },
     {
       "refs": [
@@ -45492,15 +45492,15 @@
       "round": "Тур 21",
       "venue": "ВЭБ Арена",
       "schedule": {
-        "kind": "range",
-        "from": "2027-03-19",
-        "through": "2027-03-21"
+        "kind": "timed",
+        "date": "2027-03-21",
+        "time": "16:30"
       },
       "status": "scheduled",
       "uid": "f80fe0515b80b92f91108c1297d5b9cf@cska-calendar",
       "created": "2026-10-12T13:36:42.227Z",
-      "modified": "2026-10-12T13:36:42.227Z",
-      "sequence": 0
+      "modified": "2026-12-10T17:40:27.814Z",
+      "sequence": 1
     },
     {
       "refs": [
@@ -45945,26 +45945,26 @@
       "seasonId": 223974,
       "season": "2025",
       "count": 4,
-      "fetchedAt": "2026-12-09T15:54:16.505Z"
+      "fetchedAt": "2026-12-10T17:40:27.814Z"
     },
     {
       "seasonId": 223979,
       "season": "2025/26",
       "count": 42,
-      "fetchedAt": "2026-12-09T15:54:16.505Z"
+      "fetchedAt": "2026-12-10T17:40:27.814Z"
     },
     {
       "seasonId": 223980,
       "season": "2026",
       "count": 9,
-      "fetchedAt": "2026-12-09T15:54:16.505Z"
+      "fetchedAt": "2026-12-10T17:40:27.814Z"
     },
     {
       "seasonId": 223981,
       "season": "2026/27",
       "count": 31,
-      "fetchedAt": "2026-12-09T15:54:16.505Z"
+      "fetchedAt": "2026-12-10T17:40:27.814Z"
     }
   ],
-  "updatedAt": "2026-12-09T15:54:16.505Z"
+  "updatedAt": "2026-12-10T17:40:27.814Z"
 }
