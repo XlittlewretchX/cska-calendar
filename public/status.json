@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:11:10.502Z",
+  "updatedAt": "2026-12-16T13:56:04.514Z",
   "matches": 1754,
   "events": 1754,
   "period": {
@@ -215,25 +215,25 @@
       "seasonId": 223974,
       "season": "2025",
       "count": 4,
-      "fetchedAt": "2026-12-16T11:11:10.502Z"
+      "fetchedAt": "2026-12-16T13:56:04.514Z"
     },
     {
       "seasonId": 223979,
       "season": "2025/26",
       "count": 42,
-      "fetchedAt": "2026-12-16T11:11:10.502Z"
+      "fetchedAt": "2026-12-16T13:56:04.514Z"
     },
     {
       "seasonId": 223980,
       "season": "2026",
       "count": 9,
-      "fetchedAt": "2026-12-16T11:11:10.502Z"
+      "fetchedAt": "2026-12-16T13:56:04.514Z"
     },
     {
       "seasonId": 223981,
       "season": "2026/27",
       "count": 31,
-      "fetchedAt": "2026-12-16T11:11:10.502Z"
+      "fetchedAt": "2026-12-16T13:56:04.514Z"
     }
   ],
   "limitations": [
