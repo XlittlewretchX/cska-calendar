@@ -132,6 +132,21 @@ export function mergeMatches(
     }
     result[result.indexOf(old)] = merged;
   }
+  // The club issued new IDs when it confirmed the two 2026/27 Cup legs
+  // against Spartak. Retire only these old placeholders, even if re-fetched.
+  for (const [placeholder, confirmed] of [
+    ['32809', '32815'],
+    ['32810', '32814'],
+  ] as const) {
+    const hasOfficialId = (match: Match, id: string) =>
+      match.refs.some((ref) => ref.source === 'pfc-cska' && ref.id === id);
+    const replacement = result.find((match) => hasOfficialId(match, confirmed));
+    if (!replacement) continue;
+    const index = result.findIndex(
+      (match) => match !== replacement && hasOfficialId(match, placeholder),
+    );
+    if (index !== -1) result.splice(index, 1);
+  }
   return result.sort((a, b) => {
     const ad = range(a.schedule)?.[0] ?? '9999',
       bd = range(b.schedule)?.[0] ?? '9999';

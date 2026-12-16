@@ -1,4 +1,4 @@
-import { load } from 'cheerio';
+import { parse as parseHtml, type DefaultTreeAdapterTypes } from 'parse5';
 import { parse } from 'devalue';
 import { z } from 'zod';
 import {
@@ -130,7 +130,26 @@ const seasonsSchema = z
   .min(1);
 export type Season = z.infer<typeof seasonsSchema>[number];
 export function discoverSeasons(html: string): Season[] {
-  const encoded = load(html)('#__NUXT_DATA__').text();
+  const pending: DefaultTreeAdapterTypes.ChildNode[] = [
+    ...parseHtml(html).childNodes,
+  ].reverse();
+  let encoded = '';
+  while (pending.length) {
+    const node = pending.pop()!;
+    if (
+      'tagName' in node &&
+      node.tagName === 'script' &&
+      node.attrs.some(
+        (attr) => attr.name === 'id' && attr.value === '__NUXT_DATA__',
+      )
+    ) {
+      encoded = node.childNodes
+        .flatMap((child) => ('value' in child ? [child.value] : []))
+        .join('');
+      break;
+    }
+    if ('childNodes' in node) pending.push(...[...node.childNodes].reverse());
+  }
   if (!encoded)
     throw new Error(
       'Official page: __NUXT_DATA__ missing; site structure changed',

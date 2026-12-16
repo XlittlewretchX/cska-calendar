@@ -214,6 +214,67 @@ describe('persistent identity and history', () => {
     expect(next.find((m) => m.uid === old[0]!.uid)!.score).toBe('2:1');
     expect(mergeMatches(old, [fixture()], later)[0]!.score).toBe('2:1');
   });
+  it('replaces only the superseded Spartak Cup placeholders and keeps confirmed UIDs', () => {
+    const cup = (id: string, schedule: Schedule, awayLeg = false) =>
+      fixture({
+        refs: [
+          {
+            source: 'pfc-cska',
+            id,
+            url: `https://pfc-cska.com/ru/matchi/kalendar-matchej/${id}/`,
+            priority: 100,
+          },
+        ],
+        home: awayLeg ? 'Спартак М' : 'ЦСКА',
+        away: awayLeg ? 'ЦСКА' : 'Спартак М',
+        competition: 'FONBET Кубок России',
+        round: 'Путь РПЛ, 1/8 финала',
+        schedule,
+      });
+    const firstRange: Schedule = {
+      kind: 'range',
+      from: '2027-03-01',
+      through: '2027-03-03',
+    };
+    const placeholders = [
+      cup('32809', firstRange),
+      cup(
+        '32810',
+        { kind: 'range', from: '2027-03-15', through: '2027-03-17' },
+        true,
+      ),
+    ];
+    const confirmed = [
+      cup('32815', { kind: 'timed', date: '2027-03-03', time: '20:00' }),
+      cup('32814', { kind: 'timed', date: '2027-03-17', time: '20:45' }, true),
+    ];
+    const unrelated = cup('99999', firstRange);
+    const old = [
+      ...mergeMatches([], [...placeholders, unrelated], now),
+      ...mergeMatches([], confirmed, now),
+    ];
+    const partial = mergeMatches(
+      mergeMatches([], placeholders, now),
+      [confirmed[0]!],
+      later,
+    );
+    expect(partial.map((m) => m.refs[0]!.id)).toEqual(['32815', '32810']);
+
+    const cleaned = mergeMatches(old, confirmed, later);
+    expect(cleaned).toEqual(mergeMatches([], [unrelated, ...confirmed], now));
+    expect(
+      mergeMatches(cleaned, [...placeholders, ...confirmed], later),
+    ).toEqual(cleaned);
+
+    const events = new ICAL.Component(
+      parseIcs(generateCalendar(cleaned)),
+    ).getAllSubcomponents('vevent');
+    expect(events.map((event) => time(event, 'dtstart').toString())).toEqual([
+      '2027-03-01',
+      '2027-03-03T17:00:00Z',
+      '2027-03-17T17:45:00Z',
+    ]);
+  });
   it('rejects empty batches', () => {
     expect(() => mergeMatches([], [], now)).toThrow('Empty');
   });
