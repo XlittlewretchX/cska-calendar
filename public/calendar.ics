@@ -33801,6 +33801,44 @@ CREATED:20261012T133642Z
 LAST-MODIFIED:20261206T112014Z
 END:VEVENT
 BEGIN:VEVENT
+UID:066467de42fbf9fcdb829efb9bc4ee31@cska-calendar
+SEQUENCE:0
+DTSTAMP:20261230T101504Z
+DTSTART:20270131T124500Z
+DTEND:20270131T144500Z
+SUMMARY:⚽ ЦСКА — Динамо М
+TRANSP:TRANSPARENT
+LOCATION:Al Nahyan Stadium
+DESCRIPTION:Зимний Кубок РПЛ\nСезон: 2027\nГруппа
+  <span>A</span>\nХозяева: ЦСКА\nГости: Динамо М\nС
+ тадион: Al Nahyan Stadium\n31 январь 2027\, 15:45 (Москв
+ а)\nПродолжительность события условная: 2
+  часа.\nhttps://pfc-cska.com/ru/matchi/kalendar-matchej/32907/
+URL;VALUE=URI:https://pfc-cska.com/ru/matchi/kalendar-matchej/32907/
+STATUS:CONFIRMED
+CREATED:20261230T101504Z
+LAST-MODIFIED:20261230T101504Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b9ec97b4b685b3af1cc6a8985e88863d@cska-calendar
+SEQUENCE:0
+DTSTAMP:20261230T101504Z
+DTSTART:20270204T120000Z
+DTEND:20270204T140000Z
+SUMMARY:⚽ Спартак М — ЦСКА
+TRANSP:TRANSPARENT
+LOCATION:Al Nahyan Stadium
+DESCRIPTION:Зимний Кубок РПЛ\nСезон: 2027\nГруппа
+  <span>A</span>\nХозяева: Спартак М\nГости: ЦСКА\n
+ Стадион: Al Nahyan Stadium\n4 февраль 2027\, 15:00 (Моск
+ ва)\nПродолжительность события условная:
+  2 часа.\nhttps://pfc-cska.com/ru/matchi/kalendar-matchej/32908/
+URL;VALUE=URI:https://pfc-cska.com/ru/matchi/kalendar-matchej/32908/
+STATUS:CONFIRMED
+CREATED:20261230T101504Z
+LAST-MODIFIED:20261230T101504Z
+END:VEVENT
+BEGIN:VEVENT
 UID:12a5c089cbeb43b289d9fdf6a096beb1@cska-calendar
 SEQUENCE:1
 DTSTAMP:20261210T174027Z
